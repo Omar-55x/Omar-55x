@@ -29,7 +29,7 @@ I'm continuously developing my skills through learning and hands-on projects.
 
 - Designed a multi-region disaster recovery architecture using the Warm Standby strategy.
 - Designed failover workflow, and data protection strategy.
-- Demonstrates practical application of AWS cloud architecture concepts.
+- Ranked different strategies for RTO/RPO, availability, and infrastructure costs.
 
 [View Repository](https://github.com/Omar-55x/aws-multi-region-disaster-recovery)
 
