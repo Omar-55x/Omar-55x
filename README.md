@@ -1,16 +1,44 @@
-## Hi there 👋
+## Hi there  👋
 
-<!--
-**Omar-55x/Omar-55x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student specialized in Cloud and DevOps Engineering. I am interested in building backend applications, working with cloud infrastructure, and exploring ways to automate and improve software deployment and operations.
 
-Here are some ideas to get you started:
+I'm continuously developing my skills through learning and hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies & Tools
+
+**Cloud & DevOps:** AWS (IAM, EC2, S3, VPC), Docker & Docker Compose, Linux, Bash Scripting, Git & GitHub
+**Programming & Backend:** Python, JavaScript, Node.js, Express, MongoDB, SQL
+
+### Certifications:
+
+- AWS Solutions Architect - Assicociate
+- Linux Foundation - Introduction to Linux (LFS101)
+
+### Featured Projects
+
+**Employee Management API**
+
+- Built a RESTful API using Node.js, Express.js, and MongoDB.
+- Containerized the application and database using Docker and Docker Compose.
+- Implemented persistent storage, networking, and health checks.
+- Tested API functionatlity using Thunder Client.
+
+[View Repository](https://github.com/Omar-55x/employee-management-api)
+
+**AWS Multi-Region Disaster Recovery**
+
+- Designed a multi-region disaster recovery architecture using the Warm Standby strategy.
+- Designed failover workflow, and data protection strategy.
+- Demonstrates practical application of AWS cloud architecture concepts.
+
+[View Repository](https://github.com/Omar-55x/aws-multi-region-disaster-recovery)
+
+### Currently Learning
+
+- CI/CD with GitHub Actions
+- Infrastructure as Code with Terraform
+
+### Contact Me
+
+- LinkedIn: www.linkedin.com/in/omar-el-bialy-a491b7368
+- Email: omar.m.bialy@gmail.com
