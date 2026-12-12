@@ -6,7 +6,8 @@ I'm continuously developing my skills through learning and hands-on projects.
 
 ### Technologies & Tools
 
-**Cloud & DevOps:** AWS (IAM, EC2, S3, VPC), Docker & Docker Compose, Linux, Bash Scripting, Git & GitHub
+**Cloud & DevOps:** AWS (IAM, EC2, S3, VPC), Docker & Docker Compose, Linux, Bash Scripting, Git & GitHub  
+
 **Programming & Backend:** Python, JavaScript, Node.js, Express, MongoDB, SQL
 
 ### Certifications:
