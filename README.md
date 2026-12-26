@@ -1,4 +1,4 @@
-## Hi there  👋
+## Hi 👋
 
 I'm a Computer Science student specialized in Cloud and DevOps Engineering. I am interested in building backend applications, working with cloud infrastructure, and exploring ways to automate and improve software deployment and operations.
 
